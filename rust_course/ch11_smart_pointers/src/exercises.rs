@@ -103,6 +103,8 @@ pub struct DropLogger {
 /// 演習11-7: Drop を実装し、破棄時に log へ "drop {name}" を追加する。
 impl Drop for DropLogger {
     fn drop(&mut self) {
-        todo!()
+        // TODO: self.log に "drop {name}" を追加する。
+        // ※ ここだけ todo!() にしていないのは、Drop の中でパニックすると
+        //   「パニック中の再パニック」でテスト全体が強制終了してしまうため。
     }
 }
