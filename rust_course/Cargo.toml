@@ -1,0 +1,10 @@
+# Rust 入門コース ワークスペース
+# 各章は独立したクレート。外部クレートには一切依存しないので完全オフラインで動作する。
+[workspace]
+resolver = "2"
+members = ["ch*"]  # ch01_hello 〜 ch13_project を自動で含める
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+publish = false

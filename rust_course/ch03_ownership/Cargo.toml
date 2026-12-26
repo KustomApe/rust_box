@@ -1,0 +1,9 @@
+[package]
+name = "ch03_ownership"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+[features]
+# `cargo test -p ch03_ownership --features solution` で模範解答をテストできる
+solution = []

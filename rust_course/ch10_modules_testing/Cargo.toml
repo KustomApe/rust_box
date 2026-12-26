@@ -1,0 +1,9 @@
+[package]
+name = "ch10_modules_testing"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+[features]
+# `cargo test -p ch10_modules_testing --features solution` で模範解答をテストできる
+solution = []

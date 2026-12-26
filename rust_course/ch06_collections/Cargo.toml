@@ -1,0 +1,9 @@
+[package]
+name = "ch06_collections"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+[features]
+# `cargo test -p ch06_collections --features solution` で模範解答をテストできる
+solution = []

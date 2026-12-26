@@ -1,0 +1,9 @@
+[package]
+name = "ch04_structs"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+[features]
+# `cargo test -p ch04_structs --features solution` で模範解答をテストできる
+solution = []

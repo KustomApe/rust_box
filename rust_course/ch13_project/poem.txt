@@ -1,0 +1,6 @@
+Rust is a language empowering everyone
+to build reliable and efficient software.
+Fast: Rust is blazingly fast and memory-efficient.
+Reliable: the rich type system and ownership model guarantee memory safety.
+Productive: Rust has great documentation and a friendly compiler.
+Trust the compiler, and the compiler will trust you.
