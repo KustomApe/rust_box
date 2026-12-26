@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rusty Shop</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>🦀 Rusty Shop</h1>
+  <input id="search" type="search" placeholder="商品を検索…" aria-label="商品検索">
+  <button id="cart-btn" aria-label="カートを開く">🛒 <span id="cart-count">0</span></button>
+</header>
+
+<main>
+  <p class="notice">5,000円以上のご注文で送料無料（通常 500円）</p>
+  <section id="products" class="grid" aria-live="polite"></section>
+</main>
+
+<aside id="cart" hidden>
+  <div class="cart-head">
+    <h2>カート</h2>
+    <button id="cart-close" aria-label="閉じる">✕</button>
+  </div>
+  <ul id="cart-lines"></ul>
+  <dl class="sum">
+    <dt>小計</dt><dd id="subtotal">¥0</dd>
+    <dt>送料</dt><dd id="shipping">¥0</dd>
+    <dt>合計</dt><dd id="total">¥0</dd>
+  </dl>
+  <form id="checkout">
+    <label>お名前 <input name="customer_name" required></label>
+    <label>メール <input name="email" type="email" required></label>
+    <button type="submit">注文を確定する</button>
+    <p id="checkout-error" class="error" role="alert"></p>
+  </form>
+</aside>
+
+<dialog id="done">
+  <h2>ご注文ありがとうございます</h2>
+  <div id="done-body"></div>
+  <form method="dialog"><button>買い物を続ける</button></form>
+</dialog>
+
+<script src="/app.js"></script>
+</body>
+</html>
